@@ -1,8 +1,8 @@
 # Pagewright design system
 
-*Draft v0.1, 2026-11-20. Taken from what the live landing page
-([`../index.html`](../index.html), webdevs-net.github.io/pagewright-info) already uses, so it
-describes reality rather than a redesign. Tokens: [`pagewright-tokens.css`](pagewright-tokens.css).
+*v0.2, 2026-12-02. Describes what the landing page
+([`../index.html`](../index.html), webdevs-net.github.io/pagewright-info) uses after the
+December redesign. Tokens: [`pagewright-tokens.css`](pagewright-tokens.css).
 Brand and voice: [BRAND.md](BRAND.md).*
 
 ## Feel
@@ -37,17 +37,17 @@ of a dashboard.
 
 | Role | Font | Size / weight |
 |---|---|---|
-| Headlines (h1 to h3), step numbers, logo wordmark | **Fraunces** (variable, opsz 9–144) | 600; h1 `clamp(2.3rem, 5vw, 3.6rem)`, h2 `clamp(1.8rem, 3.5vw, 2.5rem)`, h3 1.2rem |
+| Headlines (h1 to h3), step numbers, logo wordmark | **Fraunces** (variable, opsz 9–144) | 600; h1 `clamp(2.5rem, 5vw, 4rem)`, h2 `clamp(2rem, 4vw, 3rem)`, h3 1.25rem |
 | Body, UI, buttons | **Inter** | 400 / 500 / 600; body 17px / 1.6 |
 | Eyebrow | Inter | 0.8rem, 600, uppercase, +0.12em tracking, `--pw-warm` |
 
-Both are OFL Google Fonts. Self-host them instead of linking Google.
+Both are OFL Google Fonts, self-hosted from `fonts/` (latin subset, variable weights) instead of linking Google.
 
 ## Shape and space
 
 - **Radius:** `--pw-radius` 14px on cards, the chat panel and tiles; 999px on buttons and tags; 8–10px on small icon tiles.
 - **Content width:** 1120px max, 24px gutters.
-- **Section padding:** 88px vertical.
+- **Section padding:** 104px vertical (72px on phones).
 - **Shadow** (floating panels only): `0 20px 50px -20px rgba(29, 35, 32, .25)`.
 
 ## Components
@@ -74,6 +74,20 @@ Both are OFL Google Fonts. Self-host them instead of linking Google.
 
 ## Logo
 
-**Not decided.** The landing page uses a placeholder: the word "Pagewright" in Fraunces next
-to a green tile with a white "P". Proposals are in [`logo-proposals/`](logo-proposals/), and
-none is approved.
+**Approved (2026-12-02): proposal A**, a green speech bubble with a white pen nib:
+[`logo/pagewright-mark.svg`](logo/pagewright-mark.svg). The lockup is the mark followed by
+"Pagewright" in Fraunces 600, with a gap of about 0.3 of the mark's width. The same file is the
+favicon. It works on paper and on `--pw-ink`; don't recolor, redraw or rearrange it.
+
+## Landing page sections (December redesign)
+
+- **Hero:** headline plus a live demo: scene tabs, the chat panel and the site preview card side
+  by side. The preview's banner turns orange ("Private preview") when the AI makes a change and
+  green ("Live site") once the owner says "push it live". Labelled "Illustration".
+- **Request marquee:** sample requests in pills, scrolling slowly; static and wrapped with Reduce Motion.
+- **Three ways:** the two old ways struck through in warm orange, the Pagewright card in accent green.
+- **Bento grid** for features: a wide soft-green feature tile (new features), one dark `--pw-ink` tile
+  (phone and voice), white tiles for the rest.
+- **Guardrails** on a dark `--pw-ink` section, with a "Live versions" illustration card.
+- **Final call to action:** a rounded accent card with the short tagline.
+- Sections fade up as they scroll in; nothing moves with Reduce Motion.

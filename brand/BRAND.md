@@ -82,7 +82,7 @@ developer. If you can type a request to your AI, you can edit your site.
 | Your AI, now with a website. | |
 | Change anything. Break nothing. | Marketing only; "anything" stretches it |
 | Big edits, small talk. | |
-| Ask from the couch. Live by lunch. | Only once phone editing is confirmed |
+| Ask from the couch. Live by lunch. | Phone editing works: connect once on a computer, then use the Claude app |
 | Guardrails included. Waiting not included. | |
 | Your website, minus the to-do list. | |
 | Rewrite the homepage before your coffee cools. | |
@@ -112,8 +112,12 @@ the maker of your pages. Don't write PageWright, Page Wright or pagewright.io.
 
 ## Open
 
-- **Logo:** none approved. Two proposals are in [`logo-proposals/`](logo-proposals/); nothing
-  there is approved until the user picks one.
-- **Favicon and app icon:** follow from the logo.
-- **Fonts:** Fraunces and Inter are in use on the landing page. Self-host them (Pagewright
-  self-hosts fonts for client sites, so its own page should too).
+- **App icon:** follows from the logo; not made yet.
+
+## Decided
+
+- **Logo (2026-12-02):** proposal A, a speech bubble with a pen nib, approved. The file is
+  [`logo/pagewright-mark.svg`](logo/pagewright-mark.svg); the site's `favicon.svg` is the same
+  file. Use it exactly as it is, next to the word "Pagewright" in Fraunces 600. Proposal B is
+  kept in [`logo-proposals/`](logo-proposals/) for the record only.
+- **Fonts:** Fraunces and Inter, self-hosted on the landing page (`fonts/`, latin subset).

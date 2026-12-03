@@ -1,5 +1,5 @@
-/* Pagewright design tokens, v0.1 (2026-11-20). Source of truth: DESIGN-SYSTEM.md.
-   Values match the live landing page (index.html). */
+/* Pagewright design tokens, v0.2 (2026-12-02). Source of truth: DESIGN-SYSTEM.md.
+   Values match the landing page (index.html). */
 :root {
   --pw-bg: #faf7f2;
   --pw-surface: #ffffff;
@@ -19,6 +19,7 @@
   --pw-radius: 14px;
   --pw-radius-pill: 999px;
   --pw-wrap: 1120px;
-  --pw-section-y: 88px;
+  --pw-section-y: 104px;
+  --pw-shadow-lift: 0 30px 70px -30px rgba(29, 35, 32, 0.35);
   --pw-shadow-float: 0 20px 50px -20px rgba(29, 35, 32, 0.25);
 }
