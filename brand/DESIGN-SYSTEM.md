@@ -59,11 +59,11 @@ Both are OFL Google Fonts, self-hosted from `fonts/` (latin subset, variable wei
   - Owner bubbles: accent green, right-aligned, bottom-right corner squared.
   - AI bubbles: `--pw-ai-bubble`, left-aligned, bottom-left corner squared; any link in them is accent, weight 500.
   - Bubbles pop in one after another, and appear at once with Reduce Motion.
-- **Site preview card:** browser-dot bar, the orange **staging banner** ("STAGING PREVIEW", 0.65rem caps), then the page. It always sits next to or overlapping the chat, so the cause and the effect are seen together.
-- **Cards:** `--pw-bg` on surface sections. A "good" card (the Pagewright option in comparisons) uses `--pw-accent-soft` with a green tag.
-- **Feature tiles:** a 40px soft-green icon tile with a 1.8px-stroke line icon in accent, then title and short text.
-- **Checklist (safety):** a 30px soft-green circle with an accent check, a bold label, and a muted explanation.
-- **Steps:** numbered 42px accent circles in Fraunces.
+- **Site preview card:** browser-dot bar, the **banner** (0.62rem bold caps): orange "Private preview" while a change is waiting, green "Live site" once it is live, then the page. It always sits next to or overlapping the chat, so the cause and the effect are seen together.
+- **Cards:** `--pw-bg` on surface sections. A "good" card (the Pagewright option in comparisons) is filled `--pw-accent` with white text and a white tag.
+- **Feature tiles:** a 42px soft-green icon tile with a 1.8px-stroke line icon in accent, then title and short text.
+- **Checklist (safety):** a 34px soft-green circle with an accent check, a bold label, and a muted explanation.
+- **Steps:** numbered 48px accent circles in Fraunces.
 
 ## Imagery
 
