@@ -77,7 +77,7 @@ the AI returned. -->
 | Area | What you can do | Why it matters |
 |---|---|---|
 | **Words and lists** | Edit any text; add, remove and reorder things like projects, team members, services and job openings | Everyday edits happen the same day |
-| **Photos** | Add images from a link (for example Dropbox or Google Drive); they're optimized for the web automatically | Fast-loading pages without thinking about file formats |
+| **Photos** | Add images straight from a private Google Drive folder shared with the site once, or from any link (for example Dropbox). Any photo works, iPhone and camera RAW included; each is turned upright, stripped of location data and optimized for the web | Fast-loading pages without thinking about file formats, and nothing has to be made public |
 | **Colors** | Pick a ready-made palette or set individual colors | Contrast is checked, so text stays readable |
 | **Fonts** | Use any Google Fonts family by name, for headings and body text; typos get "did you mean" suggestions | 1,900+ fonts, served from your own site so visitors' browsers never contact Google |
 | **Layout** | Reorder home page sections, adjust spacing, content width and corner rounding, and switch between the layout options your site offers | Real design changes, inside the limits your designer set |
